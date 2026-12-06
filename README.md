@@ -23,7 +23,7 @@ Jump List Reader: a Windows utility that reads Jump List files
 
 ## User's Guide
 
-See the [User's Guide](UsersGuide.md) for downloads, runtimes, installation and usage.
+See the [User's Guide](Users%20Guide.md) for downloads, runtimes, installation and usage.
 
 
 
@@ -39,6 +39,7 @@ See the [User's Guide](UsersGuide.md) for downloads, runtimes, installation and 
 
 ## Roadmap
 
+* 2026-12-06: Fix: IDE error for multiple frameworks
 * 2026-09-10: Fix: parsing of JumpLists
 * 2026-07-06: Fix: use openMCDF instead of OLE container
 * 2026-07-01: Add: Jump List reader
