@@ -3,14 +3,14 @@ Jump List Reader: a Windows utility that reads Jump List files
 
 
 
-## Author
+## 👤 Author
 
 * [@remusrigo](https://github.com/RemusRigo)
 * [@remusrigo](https://sourceforge.net/u/remusrigo/profile)
 
 
 
-## Features
+## ✨ Features
 
 * Lists the Jump List files of the current user (Automatic Destinations and Custom Destinations)
 * Shows the application of each Jump List (from its AppID)
@@ -21,23 +21,28 @@ Jump List Reader: a Windows utility that reads Jump List files
 
 
 
-## User's Guide
+## ⚙️ User's Guide
 
 See the [User's Guide](Users%20Guide.md) for downloads, runtimes, installation and usage.
 
 
 
-## Statistics
+## 🛠️ Statistics
 
-![VB.NET](https://img.shields.io/badge/Language-VB.NET-blue)
-![VS](https://img.shields.io/badge/IDE-Visual%20Studio-purple)
+![Lang](https://img.shields.io/badge/Language-VB.NET-blue)
 <br>
-![status](https://img.shields.io/badge/status-completed-brightgreen) 
-![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/RemusRigo/JumpListReader-VB.NET/total)
+![Runtime](https://img.shields.io/badge/Runtime-.NET%208.0-lightblue)
+![Runtime](https://img.shields.io/badge/Runtime-.NET%2010.0-lightblue)
+<br>
+![IDE](https://img.shields.io/badge/IDE-Visual%20Studio-purple)
+<br>
+![status](https://img.shields.io/badge/status-completed-brightgreen)
+<br>
+![Downloads](https://img.shields.io/github/downloads/RemusRigo/JumpListReader-VB.NET/total)
 
 
 
-## Roadmap
+## 🗺️ Roadmap
 
 * 2026-12-06: Fix: IDE error for multiple frameworks
 * 2026-09-10: Fix: parsing of JumpLists
